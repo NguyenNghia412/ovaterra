@@ -1,0 +1,12 @@
+IMPORTANT: Add your background image here
+
+Please add your Ovaterra background image (mother and baby at beach) to this directory as:
+- ovaterra-bg.jpg
+
+The image should be high quality and match the design from your reference image.
+
+Recommended specifications:
+- Format: JPG or PNG
+- Minimum width: 1920px
+- Aspect ratio: 16:9 or wider
+- File size: Optimized for web (< 500KB if possible)

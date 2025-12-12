@@ -1,0 +1,9 @@
+<svg width="400" height="100" viewBox="0 0 400 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Circular icon -->
+  <circle cx="370" cy="50" r="25" fill="none" stroke="#E91E8C" stroke-width="3"/>
+  <circle cx="370" cy="50" r="18" fill="none" stroke="#00B8D4" stroke-width="3"/>
+  <circle cx="374" cy="46" r="8" fill="#E91E8C"/>
+
+  <!-- ovaterra text -->
+  <text x="10" y="65" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#000000">ovaterra</text>
+</svg>

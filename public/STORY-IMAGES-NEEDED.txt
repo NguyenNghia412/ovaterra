@@ -1,0 +1,15 @@
+IMPORTANT: Add these story page images here
+
+Please add the following images to the public directory:
+
+1. story-image-1.jpg
+   - The image of a woman stretching/exercising outdoors
+   - From the "Câu chuyện về Ovaterra" page
+   - Recommended size: 460x600px or similar aspect ratio
+
+2. story-image-2.jpg
+   - The image of a dropper with purple liquid/ingredients
+   - From the natural ingredients section
+   - Recommended size: 460x460px or similar
+
+These images are used in the /ovaterra-vn-website/page-2 route.

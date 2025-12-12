@@ -1,0 +1,14 @@
+IMPORTANT: Add these product images here
+
+Please add the following product images to the public directory:
+
+1. product-fertinatal.jpg - FERTINATAL® DHEA product image
+2. product-advanced-prenatal.jpg - Advanced Prenatal bottle
+3. product-ovoenergen.jpg - OvoEnergen CoQ10 bottle
+4. product-androenergen.jpg - AndroEnergen CoQ10 bottle
+5. product-vitamin-d3-k2.jpg - Vitamin D3 K2 bottle
+6. product-advanced-preconception.jpg - Advanced Preconception bottle
+7. product-ovamune.jpg - Ovamune bottle
+8. product-vivo.jpg - Vivo bottle
+
+These images are used in the /ovaterra-vn-website/page-3 route.
